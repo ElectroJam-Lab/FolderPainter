@@ -20,7 +20,7 @@ FolderPainter Studio 是基于 FolderPainter 0.2.4 的中文分支。你可以�
 
 从 [GitHub Releases](https://github.com/ElectroJam-Lab/FolderPainter/releases) 下载最新版。
 
-当前预发布版提供 Windows x64 安装包，适用于装有 WebView2 Runtime 的 Windows 10（19041 或更新版本）和 Windows 11。
+当前版本提供 Windows x64 安装包，适用于装有 WebView2 Runtime 的 Windows 10（19041 或更新版本）和 Windows 11。
 
 ### 苹果 SF Symbols 图标
 
